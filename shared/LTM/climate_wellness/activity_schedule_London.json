@@ -1,0 +1,29 @@
+{
+  "status": "success",
+  "location": "London",
+  "activity": "indoor",
+  "temperature_celsius": 12,
+  "uv_index": 2.5,
+  "weather_conditions": "Rainy",
+  "best_times": [
+    "See cautions below"
+  ],
+  "avoid_times": [
+    "None - all times acceptable"
+  ],
+  "recommendations": {
+    "duration": "45-90 minutes (warm up well)",
+    "intensity": "Moderate to high activity - dress warmly",
+    "hydration_strategy": "drink every 20-30 minutes",
+    "sun_protection": "SPF 15+ or minimal sun protection",
+    "weather_safety": [
+      "Avoid outdoor activities - rainy conditions"
+    ]
+  },
+  "clothing_tips": [
+    "Layers for easy adjustment",
+    "Moisture-wicking fabrics",
+    "Appropriate footwear"
+  ],
+  "timestamp": "2025-11-23T19:51:03.655452"
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "rec_lahore_38_0",
+    "recommendation": {
+      "location": "Lahore",
+      "temperature": 38,
+      "activity": "outdoor_exercise",
+      "recommendation": "Early morning (6-8am) or late evening (7-9pm) exercise recommended. Wear light colored, moisture-wicking clothing. Drink 1.5-2L water per hour. Apply SPF 50+ sunscreen. Avoid midday (11am-4pm) outdoor activities. Monitor for heat exhaustion symptoms.",
+      "hydration_ml_per_hour": 1500,
+      "uv_protection": "SPF 50+",
+      "best_time": "06:00-08:00",
+      "activity_intensity": "moderate"
+    },
+    "location": "Lahore",
+    "temperature": 38,
+    "timestamp": "2025-11-24T08:51:22.960829"
+  },
+  {
+    "id": "rec_dubai_42_1",
+    "recommendation": {
+      "location": "Dubai",
+      "temperature": 42,
+      "activity": "outdoor_exercise",
+      "recommendation": "Extremely hot conditions. Only early morning (5-7am) exercise advisable. Mandatory 2L+ water per hour. Electrolyte replacement essential. Consider indoor gym/pool instead. Heat stress risk very high. Wear cooling vest if available.",
+      "hydration_ml_per_hour": 2000,
+      "uv_protection": "SPF 70+",
+      "best_time": "05:00-07:00",
+      "activity_intensity": "light"
+    },
+    "location": "Dubai",
+    "temperature": 42,
+    "timestamp": "2025-11-24T08:51:22.999167"
+  },
+  {
+    "id": "rec_london_12_2",
+    "recommendation": {
+      "location": "London",
+      "temperature": 12,
+      "activity": "outdoor_exercise",
+      "recommendation": "Comfortable weather for outdoor activity. Layer clothing properly. Waterproof jacket recommended (rain likely). 400-500ml water per hour sufficient. No heat stress risk. Can exercise anytime during daylight. Light to moderate intensity suitable.",
+      "hydration_ml_per_hour": 450,
+      "uv_protection": "SPF 30",
+      "best_time": "Any time",
+      "activity_intensity": "high"
+    },
+    "location": "London",
+    "temperature": 12,
+    "timestamp": "2025-11-24T08:51:23.000297"
+  },
+  {
+    "id": "rec_moscow_-5_3",
+    "recommendation": {
+      "location": "Moscow",
+      "temperature": -5,
+      "activity": "outdoor_exercise",
+      "recommendation": "Cold weather precautions essential. Wear thermal layers, insulated jacket, gloves, hat, face covering. Frostbite risk on exposed skin within 30 minutes. Shorter duration exercise recommended. 300ml warm beverages per hour. Indoor alternatives preferable.",
+      "hydration_ml_per_hour": 300,
+      "uv_protection": "SPF 20",
+      "best_time": "Midday (11am-2pm) when warmest",
+      "activity_intensity": "light"
+    },
+    "location": "Moscow",
+    "temperature": -5,
+    "timestamp": "2025-11-24T08:51:23.001264"
+  },
+  {
+    "id": "rec_tokyo_25_4",
+    "recommendation": {
+      "location": "Tokyo",
+      "temperature": 25,
+      "activity": "outdoor_exercise",
+      "recommendation": "Ideal conditions for outdoor activity. Moderate hydration (700ml/hour). Standard SPF 40 sunscreen. Morning or evening preferred to avoid peak heat. Humidity moderate. Good for both cardio and strength training.",
+      "hydration_ml_per_hour": 700,
+      "uv_protection": "SPF 40",
+      "best_time": "06:00-08:00 or 18:00-20:00",
+      "activity_intensity": "high"
+    },
+    "location": "Tokyo",
+    "temperature": 25,
+    "timestamp": "2025-11-24T08:51:23.002372"
+  },
+  {
+    "id": "rec_sydney_28_5",
+    "recommendation": {
+      "location": "Sydney",
+      "temperature": 28,
+      "activity": "outdoor_exercise",
+      "recommendation": "Pleasant summer conditions. High UV index (Australia). SPF 50+ essential. 800ml water per hour. Morning (before 10am) or late afternoon (after 4pm) recommended. Watch for dehydration in sun. Beach/water activities good options.",
+      "hydration_ml_per_hour": 800,
+      "uv_protection": "SPF 50+",
+      "best_time": "06:00-10:00 or 16:00-18:00",
+      "activity_intensity": "high"
+    },
+    "location": "Sydney",
+    "temperature": 28,
+    "timestamp": "2025-11-24T08:51:23.003429"
+  },
+  {
+    "id": "rec_cairo_40_6",
+    "recommendation": {
+      "location": "Cairo",
+      "temperature": 40,
+      "activity": "outdoor_exercise",
+      "recommendation": "Extreme heat - outdoor exercise not recommended. Consider only indoor gyms or early morning (5-6am) very light activity. Desert dry conditions increase dehydration risk. 2L+ water essential. Risk of heat stroke high. Medical supervision recommended for vulnerable individuals.",
+      "hydration_ml_per_hour": 2000,
+      "uv_protection": "SPF 70+",
+      "best_time": "05:00-06:00 only",
+      "activity_intensity": "very_light"
+    },
+    "location": "Cairo",
+    "temperature": 40,
+    "timestamp": "2025-11-24T08:51:23.004601"
+  },
+  {
+    "id": "rec_vancouver_8_7",
+    "recommendation": {
+      "location": "Vancouver",
+      "temperature": 8,
+      "activity": "outdoor_exercise",
+      "recommendation": "Cool but manageable. Waterproof layers essential (frequent rain). Moisture-wicking base layer. 500ml water per hour. Good for running, hiking, cycling. Shorter duration initially if not accustomed. Watch for slippery surfaces.",
+      "hydration_ml_per_hour": 500,
+      "uv_protection": "SPF 30",
+      "best_time": "09:00-16:00",
+      "activity_intensity": "moderate"
+    },
+    "location": "Vancouver",
+    "temperature": 8,
+    "timestamp": "2025-11-24T08:51:23.005793"
+  },
+  {
+    "id": "rec_singapore_32_8",
+    "recommendation": {
+      "location": "Singapore",
+      "temperature": 32,
+      "activity": "outdoor_exercise",
+      "recommendation": "Hot and very humid (tropical). Heat stress risk moderate-high. 1.2-1.5L water per hour. SPF 50+ sunscreen. Exercise in early morning (5:30-7:30am) or evening (6:30-8:30pm). Frequent breaks essential. Swimming excellent alternative.",
+      "hydration_ml_per_hour": 1300,
+      "uv_protection": "SPF 50+",
+      "best_time": "05:30-07:30 or 18:30-20:30",
+      "activity_intensity": "moderate"
+    },
+    "location": "Singapore",
+    "temperature": 32,
+    "timestamp": "2025-11-24T08:51:23.006965"
+  },
+  {
+    "id": "rec_denver_15_9",
+    "recommendation": {
+      "location": "Denver",
+      "temperature": 15,
+      "activity": "outdoor_exercise",
+      "recommendation": "High altitude (5,280ft) - acclimatization needed. More water required due to elevation. 600ml per hour minimum. Dry air causes rapid dehydration. Layer clothing for variable mountain weather. Excellent for hiking and trail running.",
+      "hydration_ml_per_hour": 600,
+      "uv_protection": "SPF 40",
+      "best_time": "08:00-17:00",
+      "activity_intensity": "high"
+    },
+    "location": "Denver",
+    "temperature": 15,
+    "timestamp": "2025-11-24T08:51:23.008395"
+  },
+  {
+    "id": "rec_lahore_28_10",
+    "recommendation": {
+      "location": "Lahore",
+      "temperature": 28,
+      "activity": "walking",
+      "recommendation": "Pleasant weather for leisurely walking. 500ml water per hour for 1-hour walks. SPF 40 sunscreen. Morning (7-9am) or evening (5-7pm) best. Parks and green spaces recommended. Low injury risk. Suitable for all ages.",
+      "hydration_ml_per_hour": 500,
+      "uv_protection": "SPF 40",
+      "best_time": "07:00-09:00 or 17:00-19:00",
+      "activity_intensity": "light"
+    },
+    "location": "Lahore",
+    "temperature": 28,
+    "timestamp": "2025-11-24T08:51:23.010698"
+  }
+]

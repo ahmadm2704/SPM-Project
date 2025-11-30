@@ -1,0 +1,29 @@
+{
+  "status": "success",
+  "location": "Dubai",
+  "activity": "indoor",
+  "temperature_celsius": 38,
+  "uv_index": 8.5,
+  "weather_conditions": "Sunny",
+  "best_times": [
+    "See cautions below"
+  ],
+  "avoid_times": [
+    "10am-4pm"
+  ],
+  "recommendations": {
+    "duration": "15-20 minutes (multiple short sessions)",
+    "intensity": "Light activity only - CAUTION: High heat",
+    "hydration_strategy": "drink every 10-15 minutes",
+    "sun_protection": "SPF 50+ ESSENTIAL - Wear protective clothing",
+    "weather_safety": [
+      "High risk of heat exhaustion - choose indoor alternative"
+    ]
+  },
+  "clothing_tips": [
+    "Light, breathable, light-colored clothes",
+    "Wide-brimmed hat",
+    "Sunglasses with UV protection"
+  ],
+  "timestamp": "2025-11-23T19:51:21.890715"
+}

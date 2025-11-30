@@ -1,0 +1,65 @@
+{
+  "agent_id": "climate_wellness_worker_001",
+  "agent_name": "ClimateWellnessWorker",
+  "version": "1.0.0",
+  "description": "Worker agent for climate wellness recommendations",
+  "ltm_enabled": true,
+  "ltm_path": "./shared/LTM/climate_wellness",
+  "cache_ttl_seconds": 3600,
+  "capabilities": [
+    {
+      "name": "get_recommendations",
+      "description": "Generate comprehensive wellness recommendations based on weather and activity level",
+      "parameters": {
+        "location": "string (required)",
+        "activity_level": "string (low|moderate|high)",
+        "health_conditions": "array of strings"
+      }
+    },
+    {
+      "name": "analyze_conditions",
+      "description": "Analyze weather conditions and assess health risks",
+      "parameters": {
+        "location": "string (required)"
+      }
+    },
+    {
+      "name": "hydration_alert",
+      "description": "Calculate hydration needs based on temperature and activity",
+      "parameters": {
+        "temperature": "number (celsius)",
+        "activity_duration_mins": "number",
+        "activity_intensity": "string (low|moderate|high|intense)"
+      }
+    },
+    {
+      "name": "activity_schedule",
+      "description": "Schedule outdoor activities based on weather conditions",
+      "parameters": {
+        "location": "string (required)",
+        "activity_type": "string"
+      }
+    }
+  ],
+  "response_schema": {
+    "message_id": "uuid",
+    "sender": "agent_name",
+    "recipient": "SupervisorAgent_Main",
+    "type": "completion_report | error_report",
+    "related_message_id": "original_task_message_id",
+    "status": "SUCCESS | FAILURE | PARTIAL",
+    "results": "object",
+    "execution_time_ms": "number",
+    "timestamp": "ISO8601"
+  },
+  "error_handling": {
+    "retry_policy": "exponential_backoff",
+    "max_retries": 3,
+    "timeout_seconds": 30
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "handlers": ["console", "file"]
+  }
+}

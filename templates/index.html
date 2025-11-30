@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-Powered Personal Climate Wellness Dashboard">
+    <title>Climate Wellness Agent Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🌍 Climate Wellness Agent</h1>
+                <p class="subtitle">Smart AI-Powered Personal Wellness Recommendations</p>
+            </div>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <div class="agent-status" id="agent-status">
+                    <span class="status-indicator" id="status-indicator"></span>
+                    <span id="status-text">Initializing...</span>
+                </div>
+                <button id="export-responses-btn" class="btn btn-secondary" style="display: flex; align-items: center; gap: 8px;">
+                    💾 Export JSON
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- COMPREHENSIVE WELLNESS REPORT SECTION -->
+            <section class="panel panel-featured">
+                <h2>⭐ Comprehensive Wellness Report</h2>
+                <p class="section-description">Get all wellness information in one unified report</p>
+                <form id="comprehensive-form" class="form">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px;">
+                        <div class="form-group">
+                            <label for="comp-location">🌐 Location <span class="required">*</span></label>
+                            <input type="text" id="comp-location" name="location" placeholder="e.g., Lahore, London, Tokyo" list="city-suggestions" required>
+                            <datalist id="city-suggestions">
+                                <option value="Lahore"></option>
+                                <option value="Karachi"></option>
+                                <option value="Islamabad"></option>
+                                <option value="Faisalabad"></option>
+                                <option value="Rawalpindi"></option>
+                                <option value="London"></option>
+                                <option value="New York"></option>
+                                <option value="Dubai"></option>
+                                <option value="Bangkok"></option>
+                                <option value="Singapore"></option>
+                                <option value="Sydney"></option>
+                                <option value="Tokyo"></option>
+                                <option value="Paris"></option>
+                                <option value="Berlin"></option>
+                                <option value="Moscow"></option>
+                            </datalist>
+                        </div>
+                        <div class="form-group">
+                            <label for="comp-activity-level">⚡ Activity Level <span class="required">*</span></label>
+                            <select id="comp-activity-level" name="activity_level" required>
+                                <option value="">Select activity level</option>
+                                <option value="low">Low Activity</option>
+                                <option value="moderate">Moderate Activity</option>
+                                <option value="high">High Activity</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="comp-temperature">🌡️ Temperature (°C) <span class="required">*</span></label>
+                            <input type="number" id="comp-temperature" name="temperature" placeholder="e.g., 28" step="0.1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="comp-duration">⏱️ Duration (min) <span class="required">*</span></label>
+                            <input type="number" id="comp-duration" name="activity_duration_mins" placeholder="e.g., 60" min="1" step="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="comp-intensity">🏋️ Intensity <span class="required">*</span></label>
+                            <select id="comp-intensity" name="activity_intensity" required>
+                                <option value="">Select intensity</option>
+                                <option value="low">Low</option>
+                                <option value="moderate">Moderate</option>
+                                <option value="high">High</option>
+                                <option value="intense">Very Intense</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="comp-activity-type">🎯 Activity Type <span class="required">*</span></label>
+                            <input type="text" id="comp-activity-type" name="activity_type" placeholder="e.g., outdoor_exercise, sports" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 15px; font-size: 1.1em;">
+                        📊 Generate Complete Report
+                    </button>
+                </form>
+                <div id="comprehensive-result" class="result-box comprehensive-result" style="display:none;"></div>
+            </section>
+
+            <hr class="divider">
+
+            <!-- Agent Information Panel -->
+            <section class="panel info-panel">
+                <h2>📊 Agent Information</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">Agent ID</span>
+                        <span class="info-value" id="agent-id">Loading...</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Status</span>
+                        <span class="info-value" id="agent-health">Loading...</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Tasks Completed</span>
+                        <span class="info-value" id="tasks-completed">0</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Uptime</span>
+                        <span class="info-value" id="uptime">0s</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Individual Requests (Optional) -->
+            <details class="collapsible-section">
+                <summary>📋 Individual Requests (Optional)</summary>
+                <div class="collapsible-content">
+
+            <!-- Recommendations Section -->
+            <section class="panel">
+                <h2>💡 Get Wellness Recommendations</h2>
+                <form id="recommendations-form" class="form">
+                    <div class="form-group">
+                        <label for="location">🌐 Location <span class="required">*</span></label>
+                        <input type="text" id="location" name="location" placeholder="Enter your location" list="city-suggestions-recs" required>
+                        <datalist id="city-suggestions-recs">
+                            <option value="Lahore"></option>
+                            <option value="Karachi"></option>
+                            <option value="Islamabad"></option>
+                            <option value="Faisalabad"></option>
+                            <option value="London"></option>
+                            <option value="New York"></option>
+                            <option value="Dubai"></option>
+                        </datalist>
+                    </div>
+                    <div class="form-group">
+                        <label for="activity-level">⚡ Activity Level <span class="required">*</span></label>
+                        <select id="activity-level" name="activity_level" required>
+                            <option value="">Select activity level</option>
+                            <option value="low">Low Activity</option>
+                            <option value="moderate">Moderate Activity</option>
+                            <option value="high">High Activity</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">📋 Get Recommendations</button>
+                </form>
+                <div id="recommendations-result" class="result-box" style="display:none;"></div>
+            </section>
+
+            <!-- Weather Analysis Section -->
+            <section class="panel">
+                <h2>☀️ Analyze Weather Conditions</h2>
+                <form id="weather-form" class="form">
+                    <div class="form-group">
+                        <label for="weather-location">🌐 Location <span class="required">*</span></label>
+                        <input type="text" id="weather-location" name="location" placeholder="Enter location for weather analysis" list="city-suggestions-weather" required>
+                        <datalist id="city-suggestions-weather">
+                            <option value="Lahore"></option>
+                            <option value="Karachi"></option>
+                            <option value="Islamabad"></option>
+                            <option value="London"></option>
+                            <option value="New York"></option>
+                            <option value="Dubai"></option>
+                        </datalist>
+                    </div>
+                    <button type="submit" class="btn btn-primary">🔍 Analyze Weather</button>
+                </form>
+                <div id="weather-result" class="result-box" style="display:none;"></div>
+            </section>
+
+            <!-- Hydration Check Section -->
+            <section class="panel">
+                <h2>💧 Check Hydration Needs</h2>
+                <form id="hydration-form" class="form">
+                    <div class="form-group">
+                        <label for="hydration-location">🌐 Location <span class="required">*</span></label>
+                        <input type="text" id="hydration-location" name="location" placeholder="e.g., Lahore, London, Tokyo" list="city-suggestions" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="temperature">🌡️ Temperature (°C) <span class="required">*</span></label>
+                        <input type="number" id="temperature" name="temperature" step="0.1" placeholder="e.g., 28" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="activity-duration">⏱️ Duration (min) <span class="required">*</span></label>
+                        <input type="number" id="activity-duration" name="activity_duration_mins" min="1" step="1" placeholder="e.g., 60" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="intensity">🏋️ Intensity Level <span class="required">*</span></label>
+                        <select id="intensity" name="activity_intensity" required>
+                            <option value="">Select intensity</option>
+                            <option value="low">Low Intensity</option>
+                            <option value="moderate">Moderate Intensity</option>
+                            <option value="high">High Intensity</option>
+                            <option value="intense">Very Intense</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">✓ Check Hydration</button>
+                </form>
+                <div id="hydration-result" class="result-box" style="display:none;"></div>
+            </section>
+
+            <!-- Activity Scheduling Section -->
+            <section class="panel">
+                <h2>🗓️ Schedule Activities</h2>
+                <form id="activity-form" class="form">
+                    <div class="form-group">
+                        <label for="activity-location">🌐 Location <span class="required">*</span></label>
+                        <input type="text" id="activity-location" name="location" placeholder="e.g., Lahore, London, Tokyo" list="city-suggestions" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="activity-temperature">🌡️ Temperature (°C) <span class="required">*</span></label>
+                        <input type="number" id="activity-temperature" name="temperature" step="0.1" placeholder="e.g., 28" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="activity-type">🎯 Activity Type <span class="required">*</span></label>
+                        <input type="text" id="activity-type" name="activity_type" placeholder="e.g., outdoor_exercise, sports" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">📅 Schedule Activity</button>
+                </form>
+                <div id="activity-result" class="result-box" style="display:none;"></div>
+            </section>
+
+            <!-- Memory Statistics Section -->
+            <section class="panel">
+                <h2>📚 Long-Term Memory Statistics</h2>
+                <button id="refresh-ltm" class="btn btn-primary">🔄 Refresh Statistics</button>
+                <div id="ltm-stats" class="result-box" style="display:none;"></div>
+            </section>
+                </div>
+            </details>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Personal Climate Wellness Agent | SPM Project | Powered by AI</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

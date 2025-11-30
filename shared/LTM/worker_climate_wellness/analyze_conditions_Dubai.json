@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "location": "Dubai",
+  "weather_summary": {
+    "temperature": 38,
+    "humidity": 45,
+    "uv_index": 8.5,
+    "conditions": "Sunny"
+  },
+  "risk_assessment": {
+    "dehydration_risk": "high",
+    "heat_illness_risk": "high",
+    "sun_damage_risk": "high",
+    "respiratory_risk": "normal"
+  },
+  "analysis_timestamp": "2025-11-23T19:47:56.216342"
+}

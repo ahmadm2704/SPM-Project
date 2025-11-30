@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "location": "London",
+  "weather_summary": {
+    "temperature": 12,
+    "humidity": 75,
+    "uv_index": 2.5,
+    "conditions": "Rainy"
+  },
+  "risk_assessment": {
+    "dehydration_risk": "low",
+    "heat_illness_risk": "low",
+    "sun_damage_risk": "low",
+    "respiratory_risk": "normal"
+  },
+  "analysis_timestamp": "2025-11-23T19:50:47.680482"
+}

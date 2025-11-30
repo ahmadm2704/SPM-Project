@@ -1,0 +1,132 @@
+# Global Settings for Personal Climate Wellness Agent
+# Multi-Agent System Configuration
+
+app:
+  name: Personal Climate Wellness Agent
+  version: 1.0.0
+  description: AI-powered multi-agent system for wellness recommendations
+  debug: true
+  environment: development
+  port: 5000
+  host: 0.0.0.0
+
+agent:
+  # Worker agent configuration
+  worker_agents:
+    - climate_wellness
+  
+  # Agent communication
+  heartbeat_interval: 30  # seconds
+  message_timeout: 60  # seconds
+  
+  # Registry configuration
+  registry_enabled: true
+  registry_type: in_memory  # in_memory or database
+
+memory:
+  # Long-term memory configuration
+  ltm_enabled: true
+  ltm_type: file  # file or database
+  ltm_path: ./shared/LTM
+  
+  # Short-term memory (supervisor responsibility)
+  stm_window_size: 20  # number of messages to keep
+  
+  # Cleanup
+  ltm_cleanup_interval: 86400  # seconds (24 hours)
+  ltm_max_age_days: 30
+
+weather:
+  # Weather API configuration
+  api_provider: mock  # mock, openweathermap, weatherapi
+  api_key: ${WEATHER_API_KEY}
+  cache_duration_hours: 1
+  
+  # Mock data settings
+  use_mock_data: true
+  default_location: Lahore
+
+recommendations:
+  # Recommendation engine settings
+  include_uv_index: true
+  include_hydration: true
+  include_activity: true
+  include_clothing: true
+  
+  # Risk thresholds
+  high_temp_threshold: 30  # celsius
+  extreme_temp_threshold: 35
+  high_uv_index_threshold: 6
+  high_humidity_threshold: 70
+
+api:
+  # API Configuration
+  base_url: /api
+  json_pretty_print: true
+  cors_enabled: true
+  rate_limiting_enabled: false
+  
+  # Request/Response
+  request_timeout: 30
+  max_request_size: 16384  # bytes
+
+logging:
+  # Logging configuration
+  level: INFO  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+  handlers:
+    console:
+      enabled: true
+      level: INFO
+    file:
+      enabled: false
+      path: ./logs/app.log
+      max_size_mb: 10
+      backup_count: 5
+
+database:
+  # Database configuration (if needed)
+  enabled: false
+  type: sqlite  # sqlite, postgresql, mysql
+  connection_string: sqlite:///./climate_wellness.db
+
+security:
+  # Security settings
+  cors_origins:
+    - http://localhost:5000
+    - http://localhost:3000
+  
+  allowed_methods:
+    - GET
+    - POST
+    - OPTIONS
+  
+  api_key_required: false
+
+monitoring:
+  # Health check configuration
+  health_check_interval: 30
+  health_check_enabled: true
+  
+  # Metrics
+  metrics_enabled: true
+  metrics_path: ./metrics
+
+project:
+  # Project metadata
+  course: Fundamentals of Software Project Management
+  institution: NUCES FAST, Lahore
+  semester: Fall 2025
+  deadline: "2025-12-15T23:59:59Z"
+  
+  team:
+    - name: Ahmad Masood
+      id: 22I-2704
+      role: Data & Backend Developer
+    - name: Uswa Zafar
+      id: 22I-8782
+      role: Prototype & Testing Engineer
+    - name: Rehab Imtiaz
+      id: 22I-8769
+      role: Project Manager & Lead Dev

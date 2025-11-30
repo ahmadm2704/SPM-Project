@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "location": "London",
+  "timestamp": "2025-11-23T19:42:31.328127",
+  "recommendations": {
+    "hydration": {
+      "daily_intake_ml": 2000,
+      "frequency": "every 2-3 hours",
+      "include_electrolytes": false,
+      "priority": "normal"
+    },
+    "uv_protection": {
+      "recommended_spf": "SPF 15",
+      "uv_index": 2.5,
+      "severity": "low",
+      "protection_methods": [
+        "sunscreen"
+      ]
+    },
+    "activity": {
+      "status": "good",
+      "suggestion": "Good conditions for outdoor activities",
+      "recommended_activities": [
+        "running",
+        "sports",
+        "hiking"
+      ]
+    },
+    "clothing": {
+      "type": "moderate",
+      "items": [
+        "long_sleeves",
+        "lightweight_jacket"
+      ],
+      "material": "breathable_fabric"
+    }
+  },
+  "weather": {
+    "temperature": 12,
+    "feels_like": 10,
+    "humidity": 75,
+    "conditions": "Rainy",
+    "wind_speed": 20,
+    "uv_index": 2.5,
+    "visibility": 8,
+    "pressure": 1008,
+    "location": "London",
+    "timestamp": "2025-11-23T19:42:31.328093"
+  }
+}

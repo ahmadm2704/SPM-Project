@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "location": "Lahore",
+  "temperature_celsius": 28,
+  "hydration_needed_ml": 625,
+  "hydration_frequency": "every 20-30 minutes",
+  "drink_type": "water",
+  "daily_fluid_intake_ml": 937,
+  "activity_duration_mins": 60,
+  "activity_intensity": "moderate",
+  "tips": [
+    "Maintain steady hydration throughout the day",
+    "Drink water regularly even if not thirsty",
+    "Account for body temperature during recovery"
+  ],
+  "timestamp": "2025-11-23T19:42:27.017671"
+}

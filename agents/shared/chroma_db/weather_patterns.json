@@ -1,0 +1,152 @@
+[
+  {
+    "id": "weather_lahore_summer",
+    "location": "Lahore",
+    "data": {
+      "location": "Lahore",
+      "season": "Summer",
+      "temperature": 38,
+      "humidity": 65,
+      "uv_index": 11,
+      "air_quality": "Moderate to Poor (AQI 150-200)",
+      "wind_speed": 5,
+      "description": "Hot, humid summers with dust storms possible. High pollution from urban traffic."
+    },
+    "timestamp": "2025-11-24T08:51:23.037587"
+  },
+  {
+    "id": "weather_dubai_summer",
+    "location": "Dubai",
+    "data": {
+      "location": "Dubai",
+      "season": "Summer",
+      "temperature": 42,
+      "humidity": 45,
+      "uv_index": 12,
+      "air_quality": "Good to Moderate (AQI 50-100)",
+      "wind_speed": 15,
+      "description": "Extreme heat with low humidity. Sandstorms occasional. Desert conditions."
+    },
+    "timestamp": "2025-11-24T08:51:23.039469"
+  },
+  {
+    "id": "weather_london_spring",
+    "location": "London",
+    "data": {
+      "location": "London",
+      "season": "Spring",
+      "temperature": 12,
+      "humidity": 70,
+      "uv_index": 3,
+      "air_quality": "Good (AQI 20-50)",
+      "wind_speed": 8,
+      "description": "Mild, often overcast. Rain frequent. Moderate wind. Comfortable for outdoor activity."
+    },
+    "timestamp": "2025-11-24T08:51:23.040830"
+  },
+  {
+    "id": "weather_moscow_winter",
+    "location": "Moscow",
+    "data": {
+      "location": "Moscow",
+      "season": "Winter",
+      "temperature": -5,
+      "humidity": 80,
+      "uv_index": 1,
+      "air_quality": "Moderate (AQI 75-125)",
+      "wind_speed": 10,
+      "description": "Cold with regular snowfall. Strong wind chill effect. Indoor heating causes dry air indoors."
+    },
+    "timestamp": "2025-11-24T08:51:23.041931"
+  },
+  {
+    "id": "weather_tokyo_summer",
+    "location": "Tokyo",
+    "data": {
+      "location": "Tokyo",
+      "season": "Summer",
+      "temperature": 25,
+      "humidity": 60,
+      "uv_index": 7,
+      "air_quality": "Moderate (AQI 60-100)",
+      "wind_speed": 6,
+      "description": "Pleasant early summer. Occasional rain. Humidity rising. Typhoon season approaching."
+    },
+    "timestamp": "2025-11-24T08:51:23.042858"
+  },
+  {
+    "id": "weather_sydney_summer",
+    "location": "Sydney",
+    "data": {
+      "location": "Sydney",
+      "season": "Summer",
+      "temperature": 28,
+      "humidity": 50,
+      "uv_index": 9,
+      "air_quality": "Good (AQI 25-75)",
+      "wind_speed": 12,
+      "description": "Hot with ocean breeze. Extreme UV due to ozone hole proximity. Low humidity."
+    },
+    "timestamp": "2025-11-24T08:51:23.044039"
+  },
+  {
+    "id": "weather_cairo_summer",
+    "location": "Cairo",
+    "data": {
+      "location": "Cairo",
+      "season": "Summer",
+      "temperature": 40,
+      "humidity": 30,
+      "uv_index": 11,
+      "air_quality": "Poor to Moderate (AQI 120-180)",
+      "wind_speed": 8,
+      "description": "Extreme heat with very low humidity. Desert dust storms frequent. Air pollution from burning agricultural waste."
+    },
+    "timestamp": "2025-11-24T08:51:23.045516"
+  },
+  {
+    "id": "weather_vancouver_spring",
+    "location": "Vancouver",
+    "data": {
+      "location": "Vancouver",
+      "season": "Spring",
+      "temperature": 8,
+      "humidity": 75,
+      "uv_index": 2,
+      "air_quality": "Good (AQI 20-40)",
+      "wind_speed": 9,
+      "description": "Cool, wet Pacific Northwest weather. Frequent rain. Grey skies. Low UV index."
+    },
+    "timestamp": "2025-11-24T08:51:23.047029"
+  },
+  {
+    "id": "weather_singapore_year-round",
+    "location": "Singapore",
+    "data": {
+      "location": "Singapore",
+      "season": "Year-round",
+      "temperature": 32,
+      "humidity": 85,
+      "uv_index": 10,
+      "air_quality": "Moderate to Poor (AQI 50-150)",
+      "wind_speed": 4,
+      "description": "Tropical, consistently hot and humid. Monsoon season brings heavy rains. Haze from regional fires possible."
+    },
+    "timestamp": "2025-11-24T08:51:23.048500"
+  },
+  {
+    "id": "weather_denver_spring",
+    "location": "Denver",
+    "data": {
+      "location": "Denver",
+      "season": "Spring",
+      "temperature": 15,
+      "humidity": 35,
+      "uv_index": 6,
+      "air_quality": "Good (AQI 30-60)",
+      "wind_speed": 10,
+      "description": "High altitude (5,280ft) with thin air. Dry climate. Variable mountain weather. Strong UV despite cool temps."
+    },
+    "timestamp": "2025-11-24T08:51:23.050143"
+  }
+]

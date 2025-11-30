@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "location": "Dubai",
+  "temperature_celsius": 38,
+  "hydration_needed_ml": 720,
+  "hydration_frequency": "every 10-15 minutes",
+  "drink_type": "water with high electrolytes + isotonic drinks",
+  "daily_fluid_intake_ml": 1080,
+  "activity_duration_mins": 60,
+  "activity_intensity": "low",
+  "tips": [
+    "Start hydrating before exercise",
+    "Don't wait until thirsty to drink",
+    "Avoid excessive caffeine and alcohol",
+    "Monitor urine color (pale yellow is good)"
+  ],
+  "timestamp": "2025-11-23T19:51:21.889500"
+}

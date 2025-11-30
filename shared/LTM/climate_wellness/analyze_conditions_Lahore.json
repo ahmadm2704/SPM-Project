@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "location": "Lahore",
+  "weather_summary": {
+    "temperature": 28,
+    "humidity": 65,
+    "uv_index": 5.5,
+    "conditions": "Partly Cloudy"
+  },
+  "risk_assessment": {
+    "dehydration_risk": "low",
+    "heat_illness_risk": "low",
+    "sun_damage_risk": "moderate",
+    "respiratory_risk": "normal"
+  },
+  "analysis_timestamp": "2025-11-24T08:12:17.269613"
+}

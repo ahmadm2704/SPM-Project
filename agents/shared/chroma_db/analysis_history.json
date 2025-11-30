@@ -1,0 +1,122 @@
+[
+  {
+    "id": "analysis_Lahore_0",
+    "data": {
+      "location": "Lahore",
+      "temperature": 38,
+      "activity": "running",
+      "duration_mins": 30,
+      "analysis": "Heat stress risk HIGH. Actual body temp rise: ~1.5\u00b0C per 30min in 38\u00b0C heat. Required 1500ml water. Sweat rate: 1L/hour. ECG monitoring recommended for first-time exercisers in heat.",
+      "risk_level": "high",
+      "recommendations": [
+        "Reduce duration to 20min",
+        "Increase water to 1800ml/hour",
+        "Exercise before 7am only"
+      ],
+      "timestamp": "2025-11-24T08:51:23.025594"
+    },
+    "location": "Lahore",
+    "temperature": 38,
+    "timestamp": "2025-11-24T08:51:23.025645"
+  },
+  {
+    "id": "analysis_Dubai_1",
+    "data": {
+      "location": "Dubai",
+      "temperature": 42,
+      "activity": "cycling",
+      "duration_mins": 45,
+      "analysis": "Extreme heat. Temperature exceeded safe exercise threshold (40\u00b0C). Participant showed signs of heat exhaustion at 30min mark. Immediate indoor activity switch necessary. Blood pressure elevated.",
+      "risk_level": "critical",
+      "recommendations": [
+        "STOP outdoor exercise immediately",
+        "Move to air-conditioned facility",
+        "Drink 2L water with electrolytes"
+      ],
+      "timestamp": "2025-11-19T08:51:23.025594"
+    },
+    "location": "Dubai",
+    "temperature": 42,
+    "timestamp": "2025-11-24T08:51:23.026834"
+  },
+  {
+    "id": "analysis_London_2",
+    "data": {
+      "location": "London",
+      "temperature": 12,
+      "activity": "jogging",
+      "duration_mins": 60,
+      "analysis": "Optimal conditions. Participant completed 60min jog successfully. Heart rate remained steady (140-150bpm). Water intake 400ml was adequate. No thermal stress observed.",
+      "risk_level": "low",
+      "recommendations": [
+        "Continue regular outdoor activity",
+        "Can extend duration to 90min",
+        "Standard hydration adequate"
+      ],
+      "timestamp": "2025-11-14T08:51:23.025594"
+    },
+    "location": "London",
+    "temperature": 12,
+    "timestamp": "2025-11-24T08:51:23.028082"
+  },
+  {
+    "id": "analysis_Moscow_3",
+    "data": {
+      "location": "Moscow",
+      "temperature": -8,
+      "activity": "cross_country_skiing",
+      "duration_mins": 45,
+      "analysis": "Cold conditions manageable with proper gear. Core temp maintained. No frostbite risk observed. Breathing difficulty noted at -8\u00b0C - normal cold-induced response. Indoor warm-up beneficial post-exercise.",
+      "risk_level": "low",
+      "recommendations": [
+        "Thermal layers working well",
+        "Face covering essential",
+        "Hot beverage post-exercise important"
+      ],
+      "timestamp": "2025-11-09T08:51:23.025594"
+    },
+    "location": "Moscow",
+    "temperature": -8,
+    "timestamp": "2025-11-24T08:51:23.029297"
+  },
+  {
+    "id": "analysis_Tokyo_4",
+    "data": {
+      "location": "Tokyo",
+      "temperature": 25,
+      "activity": "gym_workout",
+      "duration_mins": 90,
+      "analysis": "Ideal training conditions. Sustained 90min session with 1.2L water intake. Performance metrics excellent. No heat stress indicators. Humidity (60%) not problematic.",
+      "risk_level": "low",
+      "recommendations": [
+        "Can extend sessions to 120min",
+        "Temperature optimal for strength training",
+        "Maintain current hydration protocol"
+      ],
+      "timestamp": "2025-11-04T08:51:23.025594"
+    },
+    "location": "Tokyo",
+    "temperature": 25,
+    "timestamp": "2025-11-24T08:51:23.033015"
+  },
+  {
+    "id": "analysis_Sydney_5",
+    "data": {
+      "location": "Sydney",
+      "temperature": 28,
+      "activity": "beach_volleyball",
+      "duration_mins": 60,
+      "analysis": "High UV exposure (UV index 9). Participant sunburned despite SPF 40. Required SPF 50+ due to Australia's UV intensity. Electrolyte loss significant (1.5L sweat). Heat stress moderate.",
+      "risk_level": "moderate",
+      "recommendations": [
+        "Upgrade to SPF 50+",
+        "Increase electrolyte replacement",
+        "Increase water to 900ml/hour"
+      ],
+      "timestamp": "2025-10-30T08:51:23.025594"
+    },
+    "location": "Sydney",
+    "temperature": 28,
+    "timestamp": "2025-11-24T08:51:23.034551"
+  }
+]

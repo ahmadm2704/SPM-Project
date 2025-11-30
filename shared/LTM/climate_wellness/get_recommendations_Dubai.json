@@ -1,0 +1,52 @@
+{
+  "status": "success",
+  "location": "Dubai",
+  "timestamp": "2025-11-23T19:51:21.862292",
+  "recommendations": {
+    "hydration": {
+      "daily_intake_ml": 3000,
+      "frequency": "every 2-3 hours",
+      "include_electrolytes": true,
+      "priority": "high"
+    },
+    "uv_protection": {
+      "recommended_spf": "SPF 50+",
+      "uv_index": 8.5,
+      "severity": "very_high",
+      "protection_methods": [
+        "sunscreen",
+        "hat",
+        "sunglasses"
+      ]
+    },
+    "activity": {
+      "status": "avoid_outdoor",
+      "suggestion": "Stay indoors, engage in indoor activities",
+      "recommended_activities": [
+        "walking",
+        "light_exercise"
+      ]
+    },
+    "clothing": {
+      "type": "light",
+      "items": [
+        "light_colored_loose_clothing",
+        "wide_brimmed_hat",
+        "sunglasses"
+      ],
+      "material": "breathable_cotton_or_moisture_wicking"
+    }
+  },
+  "weather": {
+    "temperature": 38,
+    "feels_like": 42,
+    "humidity": 45,
+    "conditions": "Sunny",
+    "wind_speed": 22,
+    "uv_index": 8.5,
+    "visibility": 16,
+    "pressure": 1010,
+    "location": "Dubai",
+    "timestamp": "2025-11-23T19:51:21.862281"
+  }
+}

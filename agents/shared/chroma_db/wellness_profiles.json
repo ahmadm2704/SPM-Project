@@ -1,0 +1,150 @@
+[
+  {
+    "user_id": "profile_lahore_001",
+    "data": {
+      "user_id": "profile_lahore_001",
+      "location": "Lahore",
+      "temperature": 38,
+      "activity_level": "moderate",
+      "health_conditions": [
+        "asthma"
+      ],
+      "humidity": 65,
+      "age_group": "25-35",
+      "fitness_level": "moderate"
+    },
+    "timestamp": "2025-11-24T08:51:22.948358"
+  },
+  {
+    "user_id": "profile_dubai_001",
+    "data": {
+      "user_id": "profile_dubai_001",
+      "location": "Dubai",
+      "temperature": 42,
+      "activity_level": "high",
+      "health_conditions": [],
+      "humidity": 45,
+      "age_group": "20-30",
+      "fitness_level": "high"
+    },
+    "timestamp": "2025-11-24T08:51:22.949388"
+  },
+  {
+    "user_id": "profile_london_001",
+    "data": {
+      "user_id": "profile_london_001",
+      "location": "London",
+      "temperature": 12,
+      "activity_level": "moderate",
+      "health_conditions": [
+        "arthritis"
+      ],
+      "humidity": 70,
+      "age_group": "35-50",
+      "fitness_level": "moderate"
+    },
+    "timestamp": "2025-11-24T08:51:22.950423"
+  },
+  {
+    "user_id": "profile_moscow_001",
+    "data": {
+      "user_id": "profile_moscow_001",
+      "location": "Moscow",
+      "temperature": -5,
+      "activity_level": "low",
+      "health_conditions": [
+        "heart_condition"
+      ],
+      "humidity": 80,
+      "age_group": "40-55",
+      "fitness_level": "low"
+    },
+    "timestamp": "2025-11-24T08:51:22.951237"
+  },
+  {
+    "user_id": "profile_tokyo_001",
+    "data": {
+      "user_id": "profile_tokyo_001",
+      "location": "Tokyo",
+      "temperature": 25,
+      "activity_level": "high",
+      "health_conditions": [],
+      "humidity": 60,
+      "age_group": "20-35",
+      "fitness_level": "high"
+    },
+    "timestamp": "2025-11-24T08:51:22.952600"
+  },
+  {
+    "user_id": "profile_sydney_001",
+    "data": {
+      "user_id": "profile_sydney_001",
+      "location": "Sydney",
+      "temperature": 28,
+      "activity_level": "high",
+      "health_conditions": [],
+      "humidity": 50,
+      "age_group": "25-40",
+      "fitness_level": "high"
+    },
+    "timestamp": "2025-11-24T08:51:22.953927"
+  },
+  {
+    "user_id": "profile_cairo_001",
+    "data": {
+      "user_id": "profile_cairo_001",
+      "location": "Cairo",
+      "temperature": 40,
+      "activity_level": "low",
+      "health_conditions": [
+        "diabetes"
+      ],
+      "humidity": 30,
+      "age_group": "45-60",
+      "fitness_level": "low"
+    },
+    "timestamp": "2025-11-24T08:51:22.955284"
+  },
+  {
+    "user_id": "profile_vancouver_001",
+    "data": {
+      "user_id": "profile_vancouver_001",
+      "location": "Vancouver",
+      "temperature": 8,
+      "activity_level": "high",
+      "health_conditions": [],
+      "humidity": 75,
+      "age_group": "25-40",
+      "fitness_level": "high"
+    },
+    "timestamp": "2025-11-24T08:51:22.956613"
+  },
+  {
+    "user_id": "profile_singapore_001",
+    "data": {
+      "user_id": "profile_singapore_001",
+      "location": "Singapore",
+      "temperature": 32,
+      "activity_level": "moderate",
+      "health_conditions": [],
+      "humidity": 85,
+      "age_group": "30-45",
+      "fitness_level": "moderate"
+    },
+    "timestamp": "2025-11-24T08:51:22.957765"
+  },
+  {
+    "user_id": "profile_denver_001",
+    "data": {
+      "user_id": "profile_denver_001",
+      "location": "Denver",
+      "temperature": 15,
+      "activity_level": "high",
+      "health_conditions": [],
+      "humidity": 35,
+      "age_group": "20-35",
+      "fitness_level": "high"
+    },
+    "timestamp": "2025-11-24T08:51:22.958953"
+  }
+]
